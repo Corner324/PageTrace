@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -521,11 +521,11 @@ wheels = [
 
 [[package]]
 name = "python-jsonpath"
-version = "2.2.1"
+version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ee/65/5dcdbd783b98a936f6aacee699aed4c0978d74cb0f8ad61dc59bb39b809a/python_jsonpath-2.2.1.tar.gz", hash = "sha256:3de7862cbc56566b61c2c25fe5a398bbba9466e972c1069a4c82cb60a8034dc5", size = 51022, upload-time = "2026-07-07T09:56:08.062Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1a/d6/86e81dcadcf0f193c9c71824585cde49f95f730a4dbb3e3619ad4eedad06/python_jsonpath-2.4.1.tar.gz", hash = "sha256:eab90438ac15df828449a91f43c01311936f1e898042f6afef8797d62c35acb6", size = 55419, upload-time = "2026-12-13T09:41:40.749Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2d/c1/e8ccd211bc8c411eb84341ae3ded659e6bdb926697fb7724e2dbbf8077cf/python_jsonpath-2.2.1-py3-none-any.whl", hash = "sha256:ff3a65df52336fec13e2728612d6e2a76221264762a1b5385fac5dd21ae6f40e", size = 65235, upload-time = "2026-07-07T09:56:06.755Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/a4/683c71d2bbd921e322a410257a04eb5233d252d7f4e4cb62e403478e4a5d/python_jsonpath-2.4.1-py3-none-any.whl", hash = "sha256:1a5e005a6e0bde823b24dacf1d3fbdf9572c220763aaf08456f2fc4ea17725d3", size = 69444, upload-time = "2026-12-13T09:41:39.382Z" },
 ]
 
 [[package]]
